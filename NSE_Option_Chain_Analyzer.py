@@ -55,9 +55,8 @@ class Nse:
         self.url_update: str = "https://api.github.com/repos/VarunS2002/" \
                                "Python-NSE-Option-Chain-Analyzer/releases/latest"
         self.headers: Dict[str, str] = {
-            'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) '
-                          'Chrome/130.0.0.0 Safari/537.36',
-            'accept-language': 'en,gu;q=0.9,hi;q=0.8',
+            'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36',
+            'accept-language': 'en-IN,en;q=0.9,hi-IN;q=0.8,hi;q=0.7,en-GB;q=0.6,en-US;q=0.5',
             'accept-encoding': 'gzip, deflate'}
         self.session: requests.Session = requests.Session()
         self.cookies: Dict[str, str] = {}
