@@ -2,6 +2,16 @@
 
 <br>
 
+> # [5.9](https://github.com/VarunS2002/Python-NSE-Option-Chain-Analyzer/releases/tag/5.9)
+
+## Bug Fix and Compatibility Update
+
+- Bug Fixes:
+    - Fixed "Failed to fetch Symbols. The program will now exit." caused by the use of an old user agent
+- Updated 'Auto stop at 3:30pm' to 'Auto stop at 3:45pm' to account for updated NSE trading timings
+
+<br>
+
 > # [5.8](https://github.com/VarunS2002/Python-NSE-Option-Chain-Analyzer/releases/tag/5.8)
 
 ## Bug Fix Update
