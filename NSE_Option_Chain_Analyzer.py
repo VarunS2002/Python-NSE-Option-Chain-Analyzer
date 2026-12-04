@@ -697,12 +697,12 @@ class Nse:
     def toggle_auto_stop(self, event: Optional[Event] = None) -> None:
         if self.auto_stop:
             self.auto_stop = False
-            self.options.entryconfig(self.options.index(5), label="Stop automatically at 3:30pm: Off")
-            messagebox.showinfo(title="Auto Stop Disabled", message="Program will not automatically stop at 3:30pm")
+            self.options.entryconfig(self.options.index(5), label="Stop automatically at 3:45pm: Off")
+            messagebox.showinfo(title="Auto Stop Disabled", message="Program will not automatically stop at 3:45pm")
         else:
             self.auto_stop = True
-            self.options.entryconfig(self.options.index(5), label="Stop automatically at 3:30pm: On")
-            messagebox.showinfo(title="Auto Stop Enabled", message="Program will automatically stop at 3:30pm")
+            self.options.entryconfig(self.options.index(5), label="Stop automatically at 3:45pm: On")
+            messagebox.showinfo(title="Auto Stop Enabled", message="Program will automatically stop at 3:45pm")
 
         self.config_parser.set('main', 'auto_stop', f'{self.auto_stop}')
         with open('NSE-OCA.ini', 'w') as f:
@@ -911,7 +911,7 @@ class Nse:
         self.options.add_command(label=f"Notifications: {'On' if self.notifications else 'Off'}",
                                  accelerator="(Ctrl+N)", command=self.toggle_notifications,
                                  state=NORMAL if is_windows_10_or_11 else DISABLED)
-        self.options.add_command(label=f"Stop automatically at 3:30pm: {'On' if self.auto_stop else 'Off'}",
+        self.options.add_command(label=f"Stop automatically at 3:45pm: {'On' if self.auto_stop else 'Off'}",
                                  accelerator="(Ctrl+K)", command=self.toggle_auto_stop)
         self.options.add_command(label=f"Warn Late Server Updates: {'On' if self.warn_late_update else 'Off'}",
                                  accelerator="(Ctrl+W)", command=self.toggle_warn_late_update)
@@ -1579,7 +1579,7 @@ class Nse:
             if self.update:
                 self.check_for_updates()
             self.first_run = False
-        if self.str_current_time == '15:30:00' and not self.stop and self.auto_stop \
+        if self.str_current_time == '15:45:00' and not self.stop and self.auto_stop \
                 and self.previous_date == datetime.datetime.strptime(time.strftime("%d-%b-%Y", time.localtime()),
                                                                      "%d-%b-%Y").date():
             self.stop = True
